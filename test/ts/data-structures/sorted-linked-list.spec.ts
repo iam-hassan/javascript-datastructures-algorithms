@@ -8,7 +8,7 @@ describe('SortedLinkedList', () => {
   let min: number;
   let max: number;
 
-  beforeEach(function() {
+  beforeEach(() => {
     list = new SortedLinkedList<number>();
     min = 1;
     max = 3;
