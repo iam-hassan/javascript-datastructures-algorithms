@@ -1,4 +1,4 @@
-import { findMaxValue } from '../..';
+import { findMaxValue } from '../search/min-max-search';
 
 export function countingSort(array: number[]) {
 
