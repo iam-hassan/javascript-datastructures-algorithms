@@ -3,7 +3,6 @@ import { expect } from 'chai';
 import { knapSackGreedy } from '../../../../src/ts/index';
 
 describe('KnapSack Greedy', () => {
-  const SIZE = 100;
 
   it('works with greedy approach', () => {
     const values = [3, 4, 5];

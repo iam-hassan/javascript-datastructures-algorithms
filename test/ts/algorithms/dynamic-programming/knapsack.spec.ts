@@ -3,7 +3,6 @@ import { expect } from 'chai';
 import { knapSack } from '../../../../src/ts/index';
 
 describe('KnapSack Dynamic Programming', () => {
-  const SIZE = 100;
 
   it('works with DP approach', () => {
     const values = [3, 4, 5];
