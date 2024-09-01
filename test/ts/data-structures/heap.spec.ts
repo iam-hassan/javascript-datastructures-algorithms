@@ -1,8 +1,6 @@
 import 'mocha';
 import { expect } from 'chai';
-import { MinHeap } from '../../../src/ts/index';
-import { MaxHeap } from '../../../src/ts/data-structures/heap';
-import heapSort from '../../../src/ts/algorithms/sorting/heap-sort';
+import { MinHeap, heapSort } from '../../../src/ts/index';
 
 describe('Heap', () => {
   let heap: MinHeap<number>;
@@ -55,7 +53,7 @@ describe('Heap', () => {
       [2, 4, 3, 8, 5, 6, 7, 9],
       [3, 4, 6, 8, 5, 9, 7],
       [4, 5, 6, 8, 7, 9],
-      [5, 7 , 6, 8, 9],
+      [5, 7, 6, 8, 9],
       [6, 7, 9, 8],
       [7, 8, 9],
       [8, 9],
