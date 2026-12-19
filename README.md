@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@loiane](https://github.com/loiane) in [loiane/javascript-datastructures-algorithms](https://github.com/loiane/javascript-datastructures-algorithms).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 Learning JavaScript Data Structures and Algorithms
 ===================================================
 
